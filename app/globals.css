@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+	.clip-path-polygon {
+	  clip-path: polygon(100% 0, 0 0, 100% 100%);
+	}
+  }
+
+body {
+  background-color: #f0ede4;
+}
