@@ -6,8 +6,8 @@ import { FaInstagram, FaFacebookF, FaWhatsapp } from 'react-icons/fa';
 export const Footer = () => {
   
   return ( 
-    <footer className="flex text-white py-10 w-full overflow-hidden bg-[#2D64DA] ">
-      <div className="container mx-auto flex justify-between items-center">
+    <footer className="flex flex-col py-4 text-white w-full overflow-hidden bg-[#2D64DA] ">
+      <div className="container mx-auto flex justify-between items-center m-4 py-4">
         <div className="flex space-x-8 px-3">
           <a href="#" className="text-white hover:text-pink-400">
             <FaInstagram size={46} />
@@ -20,7 +20,7 @@ export const Footer = () => {
           </a>
         </div>
         <div className="flex space-x-8">
-          <div className="flex flex-col items-center">
+          <div className="flex flex-col items-center filter drop-shadow-[0_0_0.5rem_#E34A21] animate-pulse">
             <a href="/">
               <Image
                 src={"/imgs/white-logo.png"}
@@ -48,6 +48,13 @@ export const Footer = () => {
             </li>
           </ul>
         </div>
+      </div>
+      <div className="flex mn:flex-col md:flex-row justify-evenly bg-greenGora text-center py-4">
+        <div className="flex mn:flex-col md:flex-row justify-center items-center">
+          <p className="mn:mt-2 md:mt-0 leading-4 text-OrangeLightGora text-md">
+              © {new Date().getFullYear()} InnMinds Todos los derechos reservados
+          </p>
+        </div>    
       </div>
     </footer>
   )

@@ -7,13 +7,13 @@ export const Services = () => {
         <section id="servicios" className='bg-blackIM py-8'>
             <div className='bg-blackIM my-8 py-8'> 
                 <div className='md:m-8 md:p-4 md:px-8 md:pb-2 md:mb-2'>
-                    <h1 className='flex mn:text-xl md:text-5xl font-impact text-start text-whiteIM mn:py-2 mn:mx-4 md:mx-8 md:px-8'>
+                    <h1 className='flex mn:text-xl md:text-5xl font-impact text-start text-whiteIM mn:py-4 mn:mx-4 md:mx-8 md:px-8'>
                         Nuestros servicios
                     </h1>
                 </div>
                 <div className='px-8 mx-8'>
                     <div className='flex justify-center px-10 py-2'>
-                        <div className="flex flex-col relative bg-blueIM w-96 h-[378]">
+                        <div className="flex flex-col relative bg-blueIM w-96 h-[378] transition ease-in-out delay-150 hover:-translate-y-2 duration-300">
                             <div className='Card font-impact text-3xl mx-6 mt-8 pt-4 px-8'>
                                 <h2 className='text-whiteIM font-impact'>
                                     Desarrollo Web
@@ -26,7 +26,7 @@ export const Services = () => {
                             </div>
                             <div className="absolute top-0 right-0 w-12 h-16 bg-blackIM clip-path-polygon"/>
                         </div>
-                        <div className="flex flex-col relative bg-whiteIM w-96 h-[378]">
+                        <div className="flex flex-col relative bg-whiteIM w-96 h-[378] transition ease-in-out delay-150 hover:-translate-y-2 duration-300">
                             <div className='Card font-impact text-3xl mx-6 mt-8 pt-4 px-8'>
                                 <h2 className='text-blackIM f ont-impact'>
                                     Diseño UX/UI
@@ -39,7 +39,7 @@ export const Services = () => {
                             </div>
                             <div className="absolute top-0 right-0 w-16 h-20 bg-blackIM clip-path-polygon"/>
                         </div>
-                        <div className="flex flex-col relative bg-blueIM w-96 h-[378]">
+                        <div className="flex flex-col relative bg-blueIM w-96 h-[378] transition ease-in-out delay-150 hover:-translate-y-2 duration-300">
                             <div className='Card font-impact text-3xl mx-6 mt-8 pt-4 px-6'>
                                 <h2 className='text-whiteIM font-impact'>
                                     Diseño de páginas CMS
@@ -52,7 +52,7 @@ export const Services = () => {
                             </div>
                             <div className="absolute top-0 right-0 w-16 h-20 bg-blackIM clip-path-polygon"/>
                         </div>
-                        <div className="flex flex-col relative bg-whiteIM w-96 h-[378]">
+                        <div className="flex flex-col relative bg-whiteIM w-96 h-[378] transition ease-in-out delay-150 hover:-translate-y-2 duration-300">
                             <div className='Card font-impact text-3xl mx-6 mt-8 pt-4 px-8'>
                                 <h2 className='text-blackIM font-impact'>
                                     Realidades Mixtas

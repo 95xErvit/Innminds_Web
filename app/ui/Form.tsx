@@ -16,13 +16,13 @@ export const Form = () => {
   };
      
   return (
-        <div id="form" className=" bg-blackIM p-6">
+        <div id="form" className=" bg-blackIM py-2 px-6">
             <div className="flex flex-col justify-center mn:my-4 md:mx-8 md:px-8">
-                <div className='md:m-8 md:p-4'>
+                <div className='md:m-8 md:p-8'>
                     <h2 className="font-impact text-5xl text-white mb-4">
                         ¡Hablemos de tu proyecto!
                     </h2>
-                    <p className='flex flex-wrap font-avenirLight text-2xl text-white my-8'>
+                    <p className='flex flex-wrap font-avenirLight text-2xl text-white my-6'>
                         Completa el formulario y cuéntanos sobre tus ideas o necesidades de diseño y desarrollo web. <br/>
                         Nos pondremos en contacto contigo para discutir cómo podemos ayudarte a crear un sitio web que destaque.
                     </p>
@@ -64,7 +64,7 @@ export const Form = () => {
                             <h2 className="font-impact text-center text-3xl text-white mb-4">
                                 Descripción de tu proyecto
                             </h2>
-                            <p className='flex flex-wrap font-avenirLight text-2xl text-white my-8 tracking-wide'>
+                            <p className='flex flex-wrap font-avenirLight text-2xl text-white my-6 tracking-wide'>
                                 Cuéntanos más sobre tu proyecto, tus objetivos y cualquier detalle específico que debamos saber.
                             </p>
                             <div className="w-full">
