@@ -18,14 +18,29 @@ export const NavBar = ({SetModalOpen} : any) => {
         </a>
       </div>
       <ul className="flex items-center space-x-8 font-impact text-2xl mx-6 px-6">
-        <li>
-          <a href="#proyectos" className="text-blackIM hover:text-redIM ">Proyectos</a>
+        <li className='transition ease-in-out delay-150 hover:scale-110 duration-150'>
+          <a 
+            href="#proyectos" 
+            className="text-blackIM hover:text-redIM relative before:absolute before:-bottom-1 before:left-0 before:w-0 before:h-[2px] before:bg-redIM before:transition-all before:duration-300 hover:before:w-full"
+          >
+            Proyectos
+          </a>
         </li>
-        <li>
-          <a href="#servicios" className="text-blackIM hover:text-redIM">Servicios</a>
+        <li className='transition ease-in-out delay-150 hover:scale-110 duration-150'>
+          <a 
+            href="#servicios" 
+            className="text-blackIM hover:text-redIM relative before:absolute before:-bottom-1 before:left-0 before:w-0 before:h-[2px] before:bg-redIM before:transition-all before:duration-300 hover:before:w-full"
+          >
+            Servicios
+          </a>
         </li>
-        <li>
-          <a href="#nosotros" className="text-blackIM hover:text-redIM">Equipo</a>
+        <li className='transition ease-in-out delay-150 hover:scale-110 duration-150'>
+          <a 
+            href="#nosotros" 
+            className="text-blackIM hover:text-redIM relative before:absolute before:-bottom-1 before:left-0 before:w-0 before:h-[2px] before:bg-redIM before:transition-all before:duration-300 hover:before:w-full"
+          >
+            Equipo
+          </a>
         </li>
       </ul>
     </nav>
