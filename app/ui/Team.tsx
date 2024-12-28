@@ -1,5 +1,6 @@
 'Use client'
 import React from "react"
+import JuanPablo from "@/public/imgs/JuanPablo.jpg"
 
 export const Team = () => {
     return(
@@ -47,7 +48,7 @@ export const Team = () => {
 
                     <div className="flex justify-evenly">
                         <img 
-                            className="w-52" src="https://cdn.rareblocks.xyz/collection/bakerstreet/images/team/5/member-3.png" 
+                            className="w-56" src={JuanPablo.src} 
                             alt="" 
                         />
                         <div className="flex flex-col justify-around text-whiteIM">

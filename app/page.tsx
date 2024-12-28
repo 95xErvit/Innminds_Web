@@ -17,7 +17,7 @@ export default function Home() {
       <BodyAction/>
       <Services/>
       <Portfolio/>
-      <Team/>
+      {/* <Team/> */}
       <Form/>
       <Footer/>
     </main>

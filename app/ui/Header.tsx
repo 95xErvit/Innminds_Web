@@ -6,7 +6,7 @@ export const Headers = () => {
 
   return ( 
     <>
-    <header className="flex w-full h-24 overflow-hidden bg-[#f0ede5] ">
+    <header className="flex w-full h-32 overflow-hidden bg-[#f0ede5] ">
         <NavBar/>
     </header>
     </>

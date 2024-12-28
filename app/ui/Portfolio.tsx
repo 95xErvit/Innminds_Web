@@ -7,10 +7,12 @@ export const Portfolio = () => {
   return (
     <section className='py-10 bg-whiteIM sm:py-16 lg:py-24'>
       <div id="proyectos" className='flex flex-col w-full transition-all duration-500 cursor-default px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl'>
-        <h1 className='text-5xl font-impact text-start text-blackIM mn:py-2 mn:mx-4 md:mx-8 md:px-2'>Descubre como hemos convertido ideas en realidad</h1>
-        <div className='flex gap-6 justify-center p-10 '>
+        <h1 className='mn:text-2xl xl:text-5xl font-impact text-start text-blackIM mn:py-2 mn:mx-4 md:mx-8 md:px-2'>
+          Descubre como hemos convertido ideas en realidad
+        </h1>
+        <div className='flex flex-wrap mn:flex-col md:flex-row gap-6 justify-center items-center p-10'>
           {PortfolioData.map((item, index) => (
-            <div key={index} className='border-[1px] border-blackIM bg-blackIM flex flex-col w-[329] h-[378] hover:shadow-3xl'>
+            <div key={index} className='border-[1px] border-blackIM bg-blackIM flex flex-col w-[320px] h-[416px] hover:shadow-3xl'>
               <div className='border-b-[1px] border-blackIM bg-whiteIM p-3'>
                 <h2 className='text-blackIM font-impact text-2xl'>
                   {item.title}
@@ -31,10 +33,9 @@ export const Portfolio = () => {
                   >
                     <Image
                       src={img.src}
-                      alt={img.alt}
-                      fill
+                      alt='Proyecto'
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-
+                      fill
                       style={{objectFit:"cover"}}
                       className="transition-opacity duration-300"
                     />
