@@ -78,7 +78,7 @@ export const Form = () => {
                             </div>
                         </div>
                         <div className="flex justify-center m-4 mt-0">
-                            <a href="#form" className="bg-blueIM hover:bg-bluelightIM text-white w-52 text-center mn:text-lg lg:text-3xl mn:py-3 mn:px-4 lg:py-4 lg:px-8 border-2 border-solid border-white font-impact tracking-wide">
+                            <a href="#form" className="bg-blueIM hover:bg-bluelightIM text-white mn:w-32 xl:w-52 text-center mn:text-lg lg:text-3xl mn:py-2 mn:px-4 lg:p-4 border-2 border-solid border-white font-impact tracking-wide">
                                 Enviar
                             </a>
                         </div>

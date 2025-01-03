@@ -26,19 +26,19 @@ export const BodyAction = () => {
   }, []);
 
     return(
-        <div id="nosotros" className='md:mt-6'>
-            <div className="flex mn:flex-col md:flex-row justify-between mn:mt-4 lg:mt-8 lg:p-8 lg:pb-0 lg:pr-0 bg-whiteIM">
+        <div id="nosotros" className='mt-6'>
+            <div className="flex mn:flex-col xl:flex-row justify-between xl:mt-8 xl:p-8 xl:pb-0 xl:pr-0 bg-whiteIM">
                 <div className='md:m-8 mn:text-center md:text-start'>
-                    <h1 className='flex mn:justify-center md:justify-start mn:text-xl md:text-4xl lg:text-5xl xl:text-7xl font-impact text-blackIM mn:py-2 mn:mx-4 md:mx-8 md:px-8 md:mt-8 md:pt-8'>
+                    <h1 className='flex mn:justify-center md:justify-start mn:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-impact text-blackIM mn:py-2 mn:mx-4 md:mx-8 md:px-8 md:mt-8 md:pt-8'>
                         ¡Convierte tus ideas<br/> en éxitos!
                     </h1>
-                    <p className='flex mn:justify-center md:justify-start mn:text-sm md:text-xl lg:text-2xl font-avenirNextLight text-blackIM mn:pl-4 mn:pr-4 md:m-4 md:ml-8 md:p-2 md:pl-8'>
-                        En InnMinds nos especializamos en asesorar e implementar <br/>  
-                        integraciones en la nube, convirtiendo ideas pequeñas en grandes <br/> 
+                    <p className='flex mn:justify-center md:justify-start mn:text-base md:text-xl lg:text-2xl font-avenirNextLight text-blackIM mn:pl-4 mn:pr-4 md:m-4 md:ml-8 md:p-2 md:pl-8 xl:w-[811px] xl:h-[110px]'>
+                        En InnMinds nos especializamos en asesorar e implementar 
+                        integraciones en la nube, convirtiendo ideas pequeñas en grandes 
                         éxitos de mercado y transformando emprendimientos en casos de éxito.
                     </p>
                 </div>
-                <div className="relative flex justify-end md:mt-6 md:pt-6">
+                <div className="relative flex justify-end xl:mt-6 xl:pt-6">
                     <Image
                         src={Tipografia.src}
                         alt='icon_estructure_innminds'

@@ -7,12 +7,12 @@ export const Portfolio = () => {
   return (
     <section className='py-10 bg-whiteIM sm:py-16 lg:py-24'>
       <div id="proyectos" className='flex flex-col w-full transition-all duration-500 cursor-default px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl'>
-        <h1 className='mn:text-2xl xl:text-5xl font-impact text-start text-blackIM mn:py-2 mn:mx-4 md:mx-8 md:px-2'>
+        <h1 className='mn:text-3xl xl:text-5xl font-impact text-start text-blackIM mn:py-2 mn:mx-4 md:mx-0 md:px-2'>
           Descubre como hemos convertido ideas en realidad
         </h1>
-        <div className='flex flex-wrap mn:flex-col md:flex-row gap-6 justify-center items-center p-10'>
+        <div className='flex flex-wrap mn:flex-col md:flex-row gap-6 justify-center items-center my-10'>
           {PortfolioData.map((item, index) => (
-            <div key={index} className='border-[1px] border-blackIM bg-blackIM flex flex-col w-[320px] h-[416px] hover:shadow-3xl'>
+            <div key={index} className='border-[1px] border-blackIM bg-blackIM flex flex-col mn:w-[310px] mn:h-[480px] xl:w-[380px] xl:h-[500px] hover:shadow-3xl'>
               <div className='border-b-[1px] border-blackIM bg-whiteIM p-3'>
                 <h2 className='text-blackIM font-impact text-2xl'>
                   {item.title}

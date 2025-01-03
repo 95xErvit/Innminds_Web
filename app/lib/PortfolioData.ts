@@ -1,43 +1,43 @@
 export const PortfolioData = [
     {
-        title: "Gora",
+        title: "Proyecto 1",
         description:"lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore .",
         img:[
             {
                 src: "/imgs/test.png",
-                alt: "Gora",
+                alt: "Proyecto1",
             },
             {
                 src: "/imgs/test2.png",
-                alt: "Gora",
+                alt: "Proyecto1",
             },
         ],
     },
     {
-        title: "Mi otro ejemplo",
+        title: "Proyecto 2",
         description:"lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore .",
         img:[
             {
                 src: "/imgs/test2.png",
-                alt: "Gora",
+                alt: "Proyecto2",
             },
             {
                 src: "/imgs/test.png",
-                alt: "Gora",
+                alt: "Proyecto2",
             },
         ],
     },
     {
-        title: "Mi otro ejemplo",
+        title: "Proyecto 3",
         description:"lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore .",
         img:[
             {
                 src: "/imgs/test2.png",
-                alt: "Gora",
+                alt: "Proyecto3",
             },
             {
                 src: "/imgs/test.png",
-                alt: "Gora",
+                alt: "Proyecto3",
             },
         ],
     }
