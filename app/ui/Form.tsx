@@ -64,7 +64,7 @@ export const Form = () => {
                             <div className="w-full">
                                 <input
                                     type="tel"
-                                    pattern="[0-9]{15}"
+                                    pattern="[0-9]{7-15}"
                                     placeholder='Celular'
                                     className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight"
                                     value={phone}
