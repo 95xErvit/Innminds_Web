@@ -20,7 +20,7 @@ export async function POST(request: NextRequest)
       from: process.env.EMAIL_USER, 
       to: process.env.EMAIL_USER,
       subject: "Nos envio una solicitud", 
-      text: "La persona " + data.data.Nombre + " con telefono tal: " + data.data.Telefono + " email tal: " + data.data.Correo + " con una descripcion " + data.data.Mensaje, 
+      text: "La persona " + data.data.Nombre + " con telefono: " + data.data.Telefono + " email: " + data.data.Correo + " con una descripcion " + data.data.Mensaje, 
     };
 
     await axios.post(`${process.env.HOST_API}/Api/Innminds/Crear`,data)
