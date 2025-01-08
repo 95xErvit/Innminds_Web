@@ -1,19 +1,32 @@
 'use client'
 import React, { useState } from 'react';
+import axios from 'axios';
+
 export const Form = () => {
     
-  const [name, setName] = useState<string>('');
-  const [email, setEmail] = useState<string>('');
-  const [phone, setPhone] = useState<string>('');
-  const [message, setMessage] = useState<string>('');
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log('Name:', name);
-    console.log('Email:', email);
-    console.log('Phone:', phone);
-    console.log('Message:', message)
-  };
+    const [name, setName] = useState<string>('');
+    const [email, setEmail] = useState<string>('');
+    const [phone, setPhone] = useState<string>('');
+    const [message, setMessage] = useState<string>('');
+    const [isDisable, setIsDisable] = useState<boolean>(false);
+    const [isFinish, setIsFinish] = useState<string>("");
+    const handleSubmit = async (e: React.FormEvent) => 
+    {
+        e.preventDefault();
+        setIsDisable(true)
+        try
+        {
+            const response = await axios.post("/api/email",{data:{Nombre:name, Telefono: phone, Correo:email, Mensaje:message}})
+            setIsFinish("FINALIZADO")
+            console.log('Contesto:', response);
+            
+        }
+        catch(err){
+            setIsFinish("ERROR")
+            console.log(err)
+        }
+        setIsDisable(false)
+    };
      
   return (
         <div id="form" className=" bg-blackIM py-2 px-6">
@@ -51,7 +64,7 @@ export const Form = () => {
                             <div className="w-full">
                                 <input
                                     type="tel"
-                                    pattern="[0-9]{3}"
+                                    pattern="[0-9]{15}"
                                     placeholder='Celular'
                                     className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight"
                                     value={phone}
@@ -78,9 +91,28 @@ export const Form = () => {
                             </div>
                         </div>
                         <div className="flex justify-center m-4 mt-0">
-                            <a href="#form" className="bg-blueIM hover:bg-bluelightIM text-white mn:w-32 xl:w-52 text-center mn:text-lg lg:text-3xl mn:py-2 mn:px-4 lg:p-4 border-2 border-solid border-white font-impact tracking-wide">
+                            <button disabled={isDisable} type='submit' className="bg-blueIM hover:bg-bluelightIM text-white mn:w-32 xl:w-52 text-center mn:text-lg lg:text-3xl mn:py-2 mn:px-4 lg:p-4 border-2 border-solid border-white font-impact tracking-wide">
                                 Enviar
-                            </a>
+                            </button>
+                        </div>
+                        <div className="flex justify-center m-4 mt-0">
+                            {   
+                                isFinish === "FINALIZADO" ?
+                                (
+                                    <p className='flex flex-wrap font-avenirLight mn:text-lg lg:text-2xl text-white my-6 tracking-wide'>
+                                        Enviado con exito, muy pronto nos comunicaremos contigo.
+                                    </p> 
+                                )
+                                :
+                                isFinish === "ERROR" ?
+                                (
+                                    <p className='flex flex-wrap font-avenirLight mn:text-lg lg:text-2xl text-white my-6 tracking-wide'>
+                                        Vuelve a intentarlo nuevamente.
+                                    </p> 
+                                )
+                                :
+                                <></>
+                            }
                         </div>
                     </form>
                 </div>
