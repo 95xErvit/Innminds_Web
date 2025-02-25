@@ -1,6 +1,6 @@
 'Use client'
 import React from 'react';
-import Spline from '@splinetool/react-spline/next';
+//import Spline from '@splinetool/react-spline/next';
 
 
 export const Banner = () => {
@@ -36,9 +36,11 @@ export const Banner = () => {
         </div>
         
         {/* Contenedor de Spline con visibilidad controlada */}
-        <div className="hidden xl:flex w-full h-96">
+        
+        {/*<div className="hidden xl:flex w-full h-96">
           <Spline scene="https://prod.spline.design/AmsQOLOvIygDZMsH/scene.splinecode" />
         </div>
+*/}
       </div>
     </div>
   )
