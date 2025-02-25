@@ -1,42 +1,42 @@
 export const PortfolioData = [
     {
-        title: "Proyecto 1",
-        description:"lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore .",
+        title: "Vuelta al Mundo Tours",
+        description:"Creación de página web estilo ecommerce, para promocionar paquetes y destinos de viajes, web 100% responsiva.",
         img:[
             {
-                src: "/imgs/test.png",
+                src: "/imgs/VTM.png",
                 alt: "Proyecto1",
             },
             {
-                src: "/imgs/test2.png",
+                src: "/imgs/VTM2.png",
                 alt: "Proyecto1",
             },
         ],
     },
     {
-        title: "Proyecto 2",
-        description:"lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore .",
+        title: "Space Dropit",
+        description:"Videojuego con 10K+ de descargas en el que participo en su desarrollo uno de nuestros colaboradoes.",
         img:[
             {
-                src: "/imgs/test2.png",
+                src: "/imgs/Space.jpg",
                 alt: "Proyecto2",
             },
             {
-                src: "/imgs/test.png",
+                src: "/imgs/SpaceDropit.jpg",
                 alt: "Proyecto2",
             },
         ],
     },
     {
-        title: "Proyecto 3",
-        description:"lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore .",
+        title: "Canadog",
+        description:"Creación de pagina web para el hogar de paso CANADOG, totalmente autogestionable y con variedad de funcionalidades.",
         img:[
             {
-                src: "/imgs/test2.png",
+                src: "/imgs/CanadogWeb.png",
                 alt: "Proyecto3",
             },
             {
-                src: "/imgs/test.png",
+                src: "/imgs/Canadog.jpg",
                 alt: "Proyecto3",
             },
         ],

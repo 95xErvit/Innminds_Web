@@ -12,9 +12,9 @@ export const Portfolio = () => {
         </h1>
         <div className='flex flex-wrap mn:flex-col md:flex-row gap-6 justify-center items-center my-10'>
           {PortfolioData.map((item, index) => (
-            <div key={index} className='border-[1px] border-blackIM bg-blackIM flex flex-col mn:w-[310px] mn:h-[480px] xl:w-[380px] xl:h-[500px] hover:shadow-3xl'>
-              <div className='border-b-[1px] border-blackIM bg-whiteIM p-3'>
-                <h2 className='text-blackIM font-impact text-2xl'>
+            <div key={index} className='border-[1px] border-blackIM bg-blackIM flex flex-col mn:w-[310px] mn:h-[400px] xl:w-[380px] xl:h-[450px] hover:shadow-3xl'>
+              <div className='border-b-[1px] border-blackIM bg-bluelightIM text-center p-3'>
+                <h2 className='text-white font-impact text-[28px]'>
                   {item.title}
                 </h2>
               </div>
@@ -25,20 +25,21 @@ export const Portfolio = () => {
                 </p>
               </div>
               
-              <div className="relative w-[calc(100% - 2px)] group h-60 mx-4 mb-10">
+              <div className="relative w-[calc(100% - 2px)] group h-80 mx-4 mb-4">
                 {item.img.map((img, i) => (
                   <div
                     key={i}
                     className={` bg-white absolute inset-0 transition-opacity duration-1000 ${i === 0 ? 'opacity-100 group-hover:opacity-0' : 'opacity-0 group-hover:opacity-100'}`}
                   >
-                    <Image
-                      src={img.src}
-                      alt='Proyecto'
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      fill
-                      style={{objectFit:"cover"}}
-                      className="transition-opacity duration-300"
-                    />
+                    <a href="https://www.vueltalmundotours.com.co/" target="_blank" rel="noopener noreferrer">
+                      <Image
+                        src={img.src}
+                        alt="Proyecto"
+                        fill
+                        style={{ objectFit: "fill" }}
+                        className="transition-opacity duration-300 cursor-pointer"
+                      />
+                    </a>
                   </div>
                 ))}
               </div>
