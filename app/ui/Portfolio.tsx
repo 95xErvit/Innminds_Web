@@ -5,8 +5,8 @@ import Image from "next/image";
 
 export const Portfolio = () => {
   return (
-    <section className='py-10 bg-whiteIM sm:py-16 lg:py-24'>
-      <div id="proyectos" className='flex flex-col w-full transition-all duration-500 cursor-default px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl'>
+    <section id="proyectos" className='py-10 bg-whiteIM sm:py-16 lg:py-24'>
+      <div className='flex flex-col w-full transition-all duration-500 cursor-default px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl'>
         <h1 className='mn:text-3xl xl:text-5xl font-impact text-start text-blackIM mn:py-2 mn:mx-4 md:mx-0 md:px-2'>
           Descubre como hemos convertido ideas en realidad
         </h1>
@@ -25,7 +25,7 @@ export const Portfolio = () => {
                 </p>
               </div>
               
-              <div className="relative w-[calc(100% - 2px)] group h-80 mx-4 mb-4">
+              <div className="relative w-90 group h-52 mx-4 mb-4">
                 {item.img.map((img, i) => (
                   <div
                     key={i}

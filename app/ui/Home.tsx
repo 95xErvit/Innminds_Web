@@ -1,4 +1,4 @@
-'Use client'
+'use client'
 import React from 'react';
 import { Headers } from "./Header";
 import { Banner } from "./Banner";

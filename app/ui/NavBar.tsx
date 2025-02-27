@@ -41,10 +41,10 @@ export const NavBar = ({ SetModalOpen }: any) => {
         </li>
         <li className="transition ease-in-out delay-180 hover:scale-110 duration-180">
           <a
-            href="#nosotros"
+            href="#Planes"
             className="text-blackIM hover:text-redIM relative before:absolute before:-bottom-1 before:left-0 before:w-0 before:h-[2px] before:bg-redIM before:transition-all before:duration-300 hover:before:w-full"
           >
-            Nosotros
+            Planes
           </a>
         </li>
       </ul>
@@ -110,11 +110,11 @@ export const NavBar = ({ SetModalOpen }: any) => {
             </li>
             <li>
               <a
-                href="#nosotros"
+                href="#Planes"
                 className="text-blackIM hover:text-redIM relative before:absolute before:-bottom-1 before:left-0 before:w-0 before:h-[2px] before:bg-redIM before:transition-all before:duration-300 hover:before:w-full"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Nosotros
+                Planes
               </a>
             </li>
           </ul>

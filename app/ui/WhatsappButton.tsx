@@ -1,7 +1,6 @@
 'use client'
 import React, { useEffect, useState } from 'react';
 import { FaWhatsapp } from 'react-icons/fa';
-import Link from "next/link";
 
 export const WhatsappButton = () => {
   const [isVisible, setIsVisible] = useState(true);
@@ -32,16 +31,17 @@ export const WhatsappButton = () => {
         ${ isVisible ? 'opacity-100' : 'opacity-0 pointer-events-none'}`
       }
     >
-    <Link
-      href='https://wa.me/+573104684683' 
+    <a
+      href='https://wa.me/+573008776477?text=Hola,%20estoy%20interesado%20en%20cotizar%20un%20servicio.%20%C2%BFPodr%C3%ADan%20ayudarme?' 
       target='_blank'
+      rel="noopener noreferrer"
       className="flex items-center justify-center w-20 h-20 bg-green-400 hover:bg-blue-700 text-white rounded-full shadow-lg transition-transform transform hover:scale-110"
       aria-label="Contact Us"
     >
       <div className="text-white hover:text-white">
         <FaWhatsapp size={50} />
       </div>
-    </Link>
+    </a>
   </div>
   )
 }

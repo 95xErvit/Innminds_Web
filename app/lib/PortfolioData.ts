@@ -15,7 +15,7 @@ export const PortfolioData = [
     },
     {
         title: "Space Dropit",
-        description:"Videojuego con 10K+ de descargas en el que participo en su desarrollo uno de nuestros colaboradoes.",
+        description:"Videojuego con 10K+ de descargas, proyecto en el que participo en su desarrollo uno de nuestros colaboradoes.",
         img:[
             {
                 src: "/imgs/Space.jpg",

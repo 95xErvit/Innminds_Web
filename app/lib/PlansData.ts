@@ -102,7 +102,7 @@ export const PlansData = [
       ],
     },
     {
-      category: "Desarrollo de Videojuegos",
+      category: "Videojuegos",
       plans: [
         {
             Title: "Basico:",
@@ -118,7 +118,7 @@ export const PlansData = [
         },
         {
           Title: "Medio:",
-          name: "Juego 2D/3D",
+          name: "Juegos 2D/3D",
           publico: "Medianas empresas y estudios de desarrollo",
           servicios: [
             "Diseño y desarrollo de un juego 2D/3D con mecánicas avanzadas",
@@ -131,10 +131,10 @@ export const PlansData = [
         },
         {
           Title: "Avanzado:",
-          name: "Juego 3D",
-          publico: "Grandes empresas y proyectos AAA",
+          name: "Juegos 2D/3D",
+          publico: "Grandes empresas",
           servicios: [
-            "Diseño y desarrollo de un juego 3D con gráficos de alta calidad",
+            "Diseño y desarrollo de video juegos 2D/3D con gráficos de alta calidad",
             "Integración de realidad virtual (opcional)",
             "Desarrollo de inteligencia artificial para NPCs",
             "Sistema multijugador en línea",

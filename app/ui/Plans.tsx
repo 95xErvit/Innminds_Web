@@ -7,17 +7,14 @@ export const Plans = () => {
   const activeCategory = PlansData.find(category => category.category === activeTab);
 
   return (
-    <section className="py-4 bg-whiteIM sm:py-16 lg:py-14">
-        <div
-            id="proyectos"
-            className="flex flex-col w-full transition-all duration-500 cursor-default px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl"
-        >
+    <section id="Planes" className="py-4 bg-whiteIM sm:py-16 lg:py-14">
+      <div className="flex flex-col w-full transition-all duration-500 cursor-default px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl">
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-impact text-start text-blackIM py-2 px-4">
           Planes que se ajustan a tus necesidades
         </h1>
 
         {/* Tabs de navegación */}
-        <div className="flex flex-wrap gap-4 my-14 mn:px-2 lg:px-4 mn:justify-center lg:justify-start">
+        <div className="flex flex-wrap gap-4 my-10 mn:px-2 lg:px-4 mn:justify-center lg:justify-start">
           {PlansData.map((category, index) => (
             <button
               key={index}
@@ -58,8 +55,15 @@ export const Plans = () => {
                   <span className="font-bold text-xl text-white">Desde: </span>
                   {plan.precio}
                 </div>
-                <div className="p-4 bg-blueIM text-center hover:bg-orangeIM text-white hover:text-blueIM">
-                  <button className="font-bold text-xl sm:text-2xl">Cotizar</button>
+                <div className="p-4 bg-blueIM text-center hover:bg-orangeIM text-white hover:text-blueIM cursor-pointer">
+                  <a 
+                    href='https://wa.me/+573008776477?text=Hola,%20estoy%20interesado%20en%20cotizar%20un%20servicio.%20%C2%BFPodr%C3%ADan%20ayudarme?' 
+                    target="_blank"
+                    rel="noopener noreferrer" 
+                    className="font-bold text-xl sm:text-2xl"
+                  >
+                      Cotizar
+                  </a>
                 </div>
               </div>
             ))}
