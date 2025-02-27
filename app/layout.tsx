@@ -4,8 +4,8 @@ import { WhatsappButton } from "./ui/WhatsappButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "INNMINDS SAS",
-  description: "Innova, descubre, abre tu mente",
+  title: "InnMinds",
+  description: "¡Convirtiendo ideas en grandes exitos!",
 };
 
 export default function RootLayout({
