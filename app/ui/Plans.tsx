@@ -55,16 +55,14 @@ export const Plans = () => {
                   <span className="font-bold text-xl text-white">Desde: </span>
                   {plan.precio}
                 </div>
-                <div className="p-4 bg-blueIM text-center hover:bg-orangeIM text-white hover:text-blueIM cursor-pointer">
-                  <a 
-                    href='https://wa.me/+573008776477?text=Hola,%20estoy%20interesado%20en%20cotizar%20un%20servicio.%20%C2%BFPodr%C3%ADan%20ayudarme?' 
-                    target="_blank"
-                    rel="noopener noreferrer" 
-                    className="font-bold text-xl sm:text-2xl"
-                  >
-                      Cotizar
-                  </a>
-                </div>
+                <a 
+                  href='https://wa.me/+573008776477?text=Hola,%20estoy%20interesado%20en%20cotizar%20un%20servicio.%20%C2%BFPodr%C3%ADan%20ayudarme?' 
+                  target="_blank"
+                  rel="noopener noreferrer" 
+                  className="font-bold text-xl sm:text-2xl p-4 bg-blueIM text-center hover:bg-orangeIM text-white hover:text-blueIM cursor-pointer"
+                >
+                    Cotizar
+                </a>
               </div>
             ))}
           </div>

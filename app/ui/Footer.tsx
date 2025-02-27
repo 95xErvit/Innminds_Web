@@ -63,10 +63,10 @@ export const Footer = () => {
               <a type='tel' className="hover:">+57 3008776477</a>
             </li>
             <li>
-              <a type='email' className="hover:">innminds.sas@gmail.com</a>
+              <a href='mailto:innmindsas.co@gmail.com' type='email' className=" hover:underline">innmindsas.co@gmail.com</a>
             </li>
             <li>
-              <a href="#" className="hover:">Medellín - colombia</a>
+              <a className="hover:">Medellín - colombia</a>
             </li>
           </ul>
         </div>

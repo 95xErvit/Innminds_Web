@@ -31,7 +31,7 @@ export const Portfolio = () => {
                     key={i}
                     className={` bg-white absolute inset-0 transition-opacity duration-1000 ${i === 0 ? 'opacity-100 group-hover:opacity-0' : 'opacity-0 group-hover:opacity-100'}`}
                   >
-                    <a href="https://www.vueltalmundotours.com.co/" target="_blank" rel="noopener noreferrer">
+                    <a href={item.href} target="_blank" rel="noopener noreferrer">
                       <Image
                         src={img.src}
                         alt="Proyecto"
