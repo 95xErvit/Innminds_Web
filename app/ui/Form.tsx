@@ -44,7 +44,7 @@ export const Form = () => {
                             <input
                                 type="text"
                                 placeholder='Nombre y Apellido'
-                                className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight text-blackIM"
+                                className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight text-blackIM placeholder:mn:text-sm placeholder:md:text-base placeholder:lg:text-2xl"
                                 value={name}
                                 onChange={(e) => setName(e.target.value)}
                                 required
@@ -55,7 +55,7 @@ export const Form = () => {
                                 <input
                                     type="email"
                                     placeholder='Correo electrónico'
-                                    className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight"
+                                    className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight placeholder:mn:text-sm placeholder:md:text-base placeholder:lg:text-2xl"
                                     value={email}
                                     onChange={(e) => setEmail(e.target.value)}
                                     required
@@ -66,7 +66,7 @@ export const Form = () => {
                                     type="tel"
                                     pattern="[0-9]{7-15}"
                                     placeholder='Celular'
-                                    className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight"
+                                    className="w-full p-3 mn:text-lg lg:text-2xl font-avenirLight placeholder:mn:text-sm placeholder:md:text-base placeholder:lg:text-2xl"
                                     value={phone}
                                     onChange={(e) => setPhone(e.target.value)}
                                     required
@@ -83,7 +83,7 @@ export const Form = () => {
                             <div className="w-full">
                                 <textarea 
                                     placeholder='Descripción del proyecto'
-                                    className="w-full h-32 resize-none p-4 mn:text-lg lg:text-2xl font-avenirLight"
+                                    className="w-full h-32 resize-none p-4 mn:text-lg lg:text-2xl font-avenirLight placeholder:mn:text-sm placeholder:md:text-base placeholder:lg:text-2xl"
                                     value={message}
                                     onChange={(e) => setMessage(e.target.value)}
                                     required

@@ -9,17 +9,32 @@ export const Footer = () => {
     <footer className="flex flex-col py-4 text-white w-full overflow-hidden bg-[#2D64DA]">
       <div className="flex mn:flex-col md:flex-row justify-around items-center m-4 p-4 mn:gap-8 lg:gap-4">
         <div className="flex space-x-8 px-3">
-          <a href="#" className="text-white hover:text-pink-400">
+          <a 
+            href="https://www.instagram.com/innmindsco/" 
+            target='_blank'
+            rel="noopener noreferrer" 
+            className="text-white hover:text-pink-400"
+          >
             <FaInstagram
               className="mn:w-8 mn:h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 lg:w-14 lg:h-14 xl:w-16 xl:h-16"
             />
           </a>
-          <a href="#" className="text-white hover:text-blue-300">
+          <a 
+            href="https://www.facebook.com/profile.php?id=61564838560666&locale=es_LA"
+            target='_blank'
+            rel="noopener noreferrer"  
+            className="text-white hover:text-blue-300"
+          >
             <FaFacebookF
               className="mn:w-8 mn:h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 lg:w-14 lg:h-14 xl:w-16 xl:h-16"
             />
           </a>
-          <a href="#" className="text-white hover:text-green-400 ease-out">
+          <a 
+            href="https://wa.me/+573008776477?text=Hola,%20estoy%20interesado%20en%20cotizar%20un%20servicio.%20%C2%BFPodr%C3%ADan%20ayudarme?" 
+            target='_blank'
+            rel="noopener noreferrer" 
+            className="text-white hover:text-green-400 ease-out"
+          >
             <FaWhatsapp
               className="mn:w-8 mn:h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 lg:w-14 lg:h-14 xl:w-16 xl:h-16"
             />
@@ -45,7 +60,7 @@ export const Footer = () => {
           </h3>
           <ul className="space-y-1 font-avenirLight font-semibold mn:text-base xl:text-xl">
             <li>
-              <a type='tel' className="hover:">+57 0000000000</a>
+              <a type='tel' className="hover:">+57 3008776477</a>
             </li>
             <li>
               <a type='email' className="hover:">innminds.sas@gmail.com</a>

@@ -1,10 +1,9 @@
 'Use client'
 import React from 'react';
 import Avatar from './Avatar'
-import Spline from '@splinetool/react-spline/next';
 
 export const Banner = () => {
-
+  
   return(
     <div className="bg-blackIM mn:p-2 mn:py-8 md:p-8 xl:px-10">
       <div className="flex flex-col xl:flex-row xl:m-8 xl:p-4 bg-blackIM">
