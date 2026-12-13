@@ -1,6 +1,7 @@
 'use client'
 import React, { useState } from 'react';
 import axios from 'axios';
+import { Reveal } from './Reveal';
 
 export const Form = () => {
     
@@ -30,15 +31,17 @@ export const Form = () => {
      
   return (
         <div id="form" className=" bg-blackIM py-2 px-6">
-            <div className="flex flex-col justify-center mn:my-4 md:mx-8 md:px-8">
-                <div className='md:m-8 md:p-8'>
+            <div className="mx-auto max-w-7xl px-5 md:px-10">
+                <Reveal amount={0.1} className='md:my-8 md:py-8'>
                     <h2 className="font-impact mn:text-2xl xl:text-5xl text-white mb-4">
-                        ¡Hablemos de tu proyecto!
+                        Hablemos de tu proyecto
                     </h2>
+
                     <p className='flex flex-wrap font-avenirLight mn:text-lg lg:text-2xl text-white my-6'>
                         Completa el formulario y cuéntanos sobre tus ideas o necesidades de diseño y desarrollo web. <br/>
                         Nos pondremos en contacto contigo para discutir cómo podemos ayudarte a crear un sitio web que destaque.
                     </p>
+
                     <form onSubmit={handleSubmit}>
                         <div className="my-4">
                             <input
@@ -50,6 +53,7 @@ export const Form = () => {
                                 required
                             />
                         </div>
+
                         <div className='flex gap-6'>
                             <div className="w-full">
                                 <input
@@ -61,6 +65,7 @@ export const Form = () => {
                                     required
                                 />
                             </div>
+
                             <div className="w-full">
                                 <input
                                     type="tel"
@@ -73,13 +78,16 @@ export const Form = () => {
                                 />
                             </div>
                         </div>
+
                         <div className='my-6 mb-4 py-6'>
                             <h2 className="font-impact text-center mn:text-2xl xl:text-5xl text-white mb-4">
                                 Descripción de tu proyecto
                             </h2>
+
                             <p className='flex flex-wrap font-avenirLight mn:text-lg lg:text-2xl text-white my-6 tracking-wide'>
                                 Cuéntanos más sobre tu proyecto, tus objetivos y cualquier detalle específico que debamos saber.
                             </p>
+
                             <div className="w-full">
                                 <textarea 
                                     placeholder='Descripción del proyecto'
@@ -90,11 +98,13 @@ export const Form = () => {
                                 />
                             </div>
                         </div>
+
                         <div className="flex justify-center m-4 mt-0">
                             <button disabled={isDisable} type='submit' className="bg-blueIM hover:bg-bluelightIM text-white mn:w-32 xl:w-52 text-center mn:text-lg lg:text-3xl mn:py-2 mn:px-4 lg:p-4 border-2 border-solid border-white font-impact tracking-wide">
                                 Enviar
                             </button>
                         </div>
+
                         <div className="flex justify-center m-4 mt-0">
                             {   
                                 isFinish === "FINALIZADO" ?
@@ -115,7 +125,7 @@ export const Form = () => {
                             }
                         </div>
                     </form>
-                </div>
+                </Reveal>
             </div>
         </div>
     );

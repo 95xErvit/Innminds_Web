@@ -10,4 +10,26 @@
 
 body {
   background-color: #f0ede4;
+  /* Evita scroll horizontal mientras los elementos entran desde los lados */
+  overflow-x: clip;
+}
+
+
+/* Parpadeo tipo arcade (Videojuegos) */
+@keyframes blink {
+  to { visibility: hidden; }
+}
+
+/* Realidades mixtas: cubo 3D y suelo virtual */
+@keyframes spin-3d {
+  from { transform: rotateX(-22deg) rotateY(0deg); }
+  to { transform: rotateX(-22deg) rotateY(360deg); }
+}
+@keyframes grid-floor {
+  to { background-position: 0 64px; }
+}
+.animate-spin-3d { animation: spin-3d 14s linear infinite; }
+.animate-grid-floor { animation: grid-floor 2.5s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-3d, .animate-grid-floor { animation: none; }
 }

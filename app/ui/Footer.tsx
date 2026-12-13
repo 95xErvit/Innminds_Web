@@ -2,12 +2,13 @@
 import Image from 'next/image';
 import React from 'react';
 import { FaInstagram, FaFacebookF, FaWhatsapp } from 'react-icons/fa';
+import { Reveal } from './Reveal';
 
 export const Footer = () => {
   
   return ( 
-    <footer className="flex flex-col py-4 text-white w-full overflow-hidden bg-[#2D64DA]">
-      <div className="flex mn:flex-col md:flex-row justify-around items-center m-4 p-4 mn:gap-8 lg:gap-4">
+    <footer className="flex flex-col py-4 text-white w-full overflow-hidden bg-blackIM">
+      <Reveal distance={30} amount={0.1} className="flex mn:flex-col md:flex-row justify-around items-center m-4 p-4 mn:gap-8 lg:gap-4">
         <div className="flex space-x-8 px-3">
           <a 
             href="https://www.instagram.com/innmindsco/" 
@@ -42,7 +43,7 @@ export const Footer = () => {
         </div>
 
         <div className="flex space-x-8">
-          <div className="flex flex-col items-center filter drop-shadow-[0_0_0.5rem_#E34A21] animate-pulse">
+          <div className="flex flex-col items-center filter drop-shadow-[0_0_0.5rem_#E34A21] animate-pulse transform-gpu will-change-[opacity]">
             <a href="/">
               <Image
                 src={"/imgs/white-logo.png"}
@@ -54,23 +55,28 @@ export const Footer = () => {
             </a>
           </div>
         </div>
+
         <div className='mn:text-center md:text-start'>
           <h3 className="mn:text-2xl xl:text-4xl font-impact mb-2">
             Contáctanos
           </h3>
+
           <ul className="space-y-1 font-avenirLight font-semibold mn:text-base xl:text-xl">
             <li>
               <a type='tel' className="hover:">+57 3008776477</a>
             </li>
+
             <li>
               <a href='mailto:innmindsas.co@gmail.com' type='email' className=" hover:underline">innmindsas.co@gmail.com</a>
             </li>
+
             <li>
               <a className="hover:">Medellín - colombia</a>
             </li>
           </ul>
         </div>
-      </div>
+      </Reveal>
+
       <div className="flex mn:flex-col md:flex-row justify-evenly bg-greenGora text-center p-4">
         <div className="flex mn:flex-col md:flex-row justify-center items-center">
           <p className="mn:mt-2 md:mt-0 leading-4 text-OrangeLightGora text-lg">
